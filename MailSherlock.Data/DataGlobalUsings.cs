@@ -1,0 +1,11 @@
+﻿global using MailSherlock.Business.Interfaces.Repositories;
+global using MailSherlock.Business.Interfaces.UnitOfWork;
+global using MailSherlock.Data.Context;
+global using MailSherlock.Data.Repositories;
+global using MailSherlock.Data.Transactions;
+global using MailSherlock.Domain.Entities;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Microsoft.EntityFrameworkCore.Storage;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;

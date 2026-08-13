@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MaillSherlockAPI/MailSherlockAPI.csproj" />
+  <Project Path="MailSherlock.Business/MailSherlock.Business.csproj" />
+  <Project Path="MailSherlock.Data/MailSherlock.Data.csproj" />
+  <Project Path="MailSherlock.Domain/MailSherlock.Domain.csproj" />
+  <Project Path="MailSherlock.Infrastructure/MailSherlock.Infrastructure.csproj" />
+</Solution>
